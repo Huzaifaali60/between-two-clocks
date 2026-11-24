@@ -2,7 +2,7 @@
 title: My book has a page
 date: 2026-11-11
 mood: proud
-draft: false
+draft: true
 image: ''
 image_alt: ''
 ---
